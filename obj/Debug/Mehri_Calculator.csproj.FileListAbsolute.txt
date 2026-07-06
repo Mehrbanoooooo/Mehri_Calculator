@@ -1,0 +1,10 @@
+C:\Users\mehri\source\repos\Mehri_Calculator\obj\Debug\Mehri_Calculator.csproj.AssemblyReference.cache
+C:\Users\mehri\source\repos\Mehri_Calculator\obj\Debug\Mehri_Calculator.Form1.resources
+C:\Users\mehri\source\repos\Mehri_Calculator\obj\Debug\Mehri_Calculator.Properties.Resources.resources
+C:\Users\mehri\source\repos\Mehri_Calculator\obj\Debug\Mehri_Calculator.csproj.GenerateResource.cache
+C:\Users\mehri\source\repos\Mehri_Calculator\obj\Debug\Mehri_Calculator.csproj.CoreCompileInputs.cache
+C:\Users\mehri\source\repos\Mehri_Calculator\bin\Debug\Mehri_Calculator.exe.config
+C:\Users\mehri\source\repos\Mehri_Calculator\bin\Debug\Mehri_Calculator.exe
+C:\Users\mehri\source\repos\Mehri_Calculator\bin\Debug\Mehri_Calculator.pdb
+C:\Users\mehri\source\repos\Mehri_Calculator\obj\Debug\Mehri_Calculator.exe
+C:\Users\mehri\source\repos\Mehri_Calculator\obj\Debug\Mehri_Calculator.pdb
